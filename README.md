@@ -105,4 +105,3 @@ To resolve this vulnerability permanently, the application's source code was ope
 # INSECURE: Directly merging raw user text into the SQL string template
 query = "SELECT * FROM products WHERE id = '" + user_input + "'"
 cursor.execute(query)
->>>>>>> cyber3/main
