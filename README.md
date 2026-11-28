@@ -37,7 +37,7 @@ To extend security outside the node runtime environment, host logs were monitore
 * **Policy Rate Check**: High-velocity automated connection bursts successfully trigger HTTP `429` statuses, verifying that the traffic regulation logic behaves exactly as intended.
 * **Authentication Split**: Invalid token request passes are consistently dropped with `401` errors, while verified keys maintain stable `200 OK` loops.
 * **Jail Execution**: Terminal log audits verify real-time perimeter blocklisting tracking, showing attacking entities being successfully isolated by the firewall.
-=======
+  
 # CyberSecurity2
 # Phase 2: Automated Infrastructure Mapping, Directory Auditing & Security Assessments
 
